@@ -39,7 +39,7 @@ body {
   padding: 10px;
 }
 
-.next_session {
+.spread_row {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -112,5 +112,46 @@ th {
 
 .session {
   border-bottom: 1px solid #ddd; 
-padding: 10px 0;
+  padding: 10px 0;
+}
+
+.course {
+  display: block; 
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.subnav {
+  display: flex;
+  gap:10px;
+  margin: 10px auto;
+  padding: 8px 20px;
+  width: fit-content;
+  border-radius: 12px;
+  border: solid 1px black;
+}
+
+.subnav a {
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 8px 20px;
+  color: black;
+
+}
+
+.active {
+  background-color: black;
+  color: white;
+}
+
+.subnav .active {
+  background-color: black;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }

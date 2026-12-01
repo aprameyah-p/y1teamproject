@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <title>StudySPOT</title>
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html"><img src="logo_black.png" alt="StudySPOT logo" height="40"></a>
+    <a href="index.html">Home</a>
+    <a href="Study.html">Study</a>
+    <a href="Community.html">Community</a>
+    <a href="Profile.html" class="profilepic"><img src="profile.jpg" alt="My account"></a>
+  </header>
+
+
+  <div class="subnav">
+    <a href="Study.html">Tasks</a>
+    <a class="active" href="Sessions.html">Sessions</a>
+  </div>
+
+  <div class="container">
+    <div class="left">
+      <h2> Browse Sessions</h2>
+      <input type="text" placeholder="search by title, friends or course:">
+      <select>
+        <option>This Week</option>
+        <option>This Month</option>
+        <option>This Year</option>
+      </select>
+      <div class="card spread_row">
+        <div><b>Today</b>
+        <br>4pm
+        </div>
+        <div>
+          <b>Animal Rescue Help Session</b>
+          <br>
+          <small>COMP16321 Kilburn Social Area</small>
+          </div>
+        <div> Hosted by Nikki
+          <br>
+          4 of 6 going
+        </div>
+        <button class="button"> Join</button>
+        </div>
+      <div class="card spread_row">
+        <div><b>Tue</b>
+        <br>3:30pm
+        </div>
+        <div>
+          <b>RISC-V Revision Session</b>
+          <br>
+          <small>COMP15111 Main Library Study Room 11</small>
+          </div>
+        <div> Hosted by Jana
+          <br>
+          0 of 6 going
+        </div>
+        <button class="button"> Join</button>
+        </div>
+      <div class="card spread_row">
+        <div><b>12/12</b>
+        <br>11am
+        </div>
+        <div>
+          <b>Probability Study Help</b>
+          <br>
+          <small>COMP11120 Nancy Rothwell Ground Floor</small>
+          </div>
+        <div> Hosted by Shengyang
+          <br>
+          2 of 10 going
+        </div>
+        <button class="button"> Join</button>
+        </div>
+      </div>
+
+
+
+    <div class="right">
+      <div class="card">
+        <div class="session">
+          <h2>Schedule a Study Session</h2>
+          <form>
+          <label>Title</label>
+          <input type="text" placeholder="eg Lab 4">
+          <label>Course</label>
+          <input type="text" placeholder="eg COMP15111">
+          <label>Date</label>
+          <input type="date">
+          <label>Time</label>
+          <input type="time">
+          <label>Location</label>
+          <input type="text" placeholder="eg Kilburn ground floor">
+          <label>Max People</label>
+          <input type="number" placeholder="eg 6">
+          <label>Who can join?</label>
+          <select>
+            <option>Friends</option>
+            <option>Friends of Friends</option>
+            <option>Anyone</option>
+          </select>
+          <button type="button">Create Session</button>
+          </form>
+          </div>
+    </div>
+    </div>
+  </div>
+
+</body>
+</html>
